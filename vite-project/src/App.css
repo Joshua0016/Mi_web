@@ -1,0 +1,53 @@
+.header {
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    gap: 10px;
+}
+
+.header_titiulo {
+    font-size: 70px;
+}
+
+.spin {
+    animation: spin 4s linear infinite;
+
+}
+
+@keyframes spin {
+
+    from {
+        rotate: 0deg;
+    }
+
+    to {
+        rotate: 360deg;
+    }
+
+}
+
+.container_title {
+    /*contenedor del titulo 2*/
+    margin: 0 auto;
+    width: 80%;
+}
+
+.title_two {
+    font-size: 50px;
+
+}
+
+.description {
+    margin: 0 auto;
+    width: 80%;
+    background: radial-gradient(circle, transparent, #0A192F 70%, transparent 100%);
+    text-align: center;
+    padding: 15px;
+}
+
+.skills_container {
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 150px;
+    width: 80%;
+}
